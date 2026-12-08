@@ -1,0 +1,43 @@
+## 🗺️ Android Architecture Roadmap
+
+### Module 1: The Big Picture & Android Software Stack
+- [ ] **1.1 The 5 Layers of Android Architecture** — Overview of the Linux Kernel, HAL, Native Libraries & ART, Java API Framework, and System Apps.
+- [ ] **1.2 How Android Differs from Desktop Linux** — Bionic libc, Binder IPC, Wakelocks, and mobile-specific kernel modifications.
+- [ ] **1.3 Hardware & SoC Overview** — How ARM CPUs, RAM, modems, and UFS/eMMC flash storage fit together inside a smartphone.
+
+### Module 2: Boot Process & Partition Layout
+- [ ] **2.1 The Android Boot Sequence** — Step-by-step from Boot ROM → Bootloader → Kernel → `init` → Zygote → System Server.
+- [ ] **2.2 Android Partition Layout** — Deep dive into `/boot`, `/recovery`, `/system`, `/vendor`, `/cache`, and `/data` (`userdata`).
+- [ ] **2.3 Bootloader Modes & Forensic Access** — Normal boot vs. Recovery, Fastboot, and Emergency Download Mode (EDL).
+
+### Module 3: The Linux Kernel & Hardware Abstraction Layer (HAL)
+- [ ] **3.1 The Linux Kernel in Android** — Process management, memory management, network stack, and device drivers.
+- [ ] **3.2 Hardware Abstraction Layer (HAL) & Project Treble** — How Android separates vendor hardware drivers from the core OS framework.
+- [ ] **3.3 Binder IPC (Inter-Process Communication)** — How isolated Android apps and system services safely talk to each other.
+
+### Module 4: Android Runtime (ART) & Application Internals
+- [ ] **4.1 Inside an Android App (APK / AAB)** — Dissecting `AndroidManifest.xml`, `classes.dex`, `resources.arsc`, and native `.so` libraries.
+- [ ] **4.2 Dalvik vs. Android Runtime (ART)** — How app bytecode is compiled (JIT vs. AOT) into `.oat`, `.odex`, and `.vdex` files.
+- [ ] **4.3 The 4 Core App Components** — Activities, Services, Broadcast Receivers, and Content Providers (key for forensic extraction).
+
+### Module 5: Android Security Architecture
+- [ ] **5.1 Application Sandboxing & Linux UIDs** — How Android assigns every app its own user ID and private `/data/data/<package>` folder.
+- [ ] **5.2 SELinux (Security-Enhanced Linux)** — Mandatory Access Control (MAC), enforcing vs. permissive mode, and why root isn't always enough.
+- [ ] **5.3 Hardware-Backed Security (TEE & StrongBox)** — ARM TrustZone, Android Keystore, and Verified Boot (AVB).
+
+### Module 6: Storage Architecture & File Systems
+- [ ] **6.1 Flash Memory & File Systems** — NAND flash (UFS/eMMC), wear-leveling, `TRIM`, EXT4, and F2FS (Flash-Friendly File System).
+- [ ] **6.2 Full-Disk Encryption (FDE) vs. File-Based Encryption (FBE)** — Direct Boot, Credential Encrypted (CE) vs. Device Encrypted (DE) storage.
+- [ ] **6.3 Scoped Storage & User Profiles** — Multi-user architecture (`/data/user/0`), Work Profiles, and Dual/Clone app storage paths.
+
+### Module 7: System Services & Forensic Artifact Locations
+- [ ] **7.1 Core System Services** — ActivityManager, PackageManager, LocationManager, and UsageStatsService.
+- [ ] **7.2 System Logs & Diagnostics** — How `logcat`, `dumpsys`, `bugreport`, and `dropbox` record device activity.
+- [ ] **7.3 Where Forensic Artifacts Live** — Mapping system databases (`accounts.db`, `settings_secure.xml`, Wi-Fi configs, and app SQLite files).
+
+---
+
+### 📂 Repository Structure
+* `/notes` — Layer-by-layer study notes and architecture diagrams
+* `/labs` — Hands-on ADB exploration and APK/file system exercises
+* `/scripts` — Python scripts for parsing Android files and logs

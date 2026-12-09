@@ -1,9 +1,9 @@
 ## 🗺️ Android Architecture Roadmap
 
 ### Module 1: The Big Picture & Android Software Stack
-- [ ] **1.1 The 5 Layers of Android Architecture** — Overview of the Linux Kernel, HAL, Native Libraries & ART, Java API Framework, and System Apps.
-- [ ] **1.2 How Android Differs from Desktop Linux** — Bionic libc, Binder IPC, Wakelocks, and mobile-specific kernel modifications.
-- [ ] **1.3 Hardware & SoC Overview** — How ARM CPUs, RAM, modems, and UFS/eMMC flash storage fit together inside a smartphone.
+- [x] **1.1 The 5 Layers of Android Architecture** — Overview of the Linux Kernel, HAL, Native Libraries & ART, Java API Framework, and System Apps.
+- [x] **1.2 How Android Differs from Desktop Linux** — Bionic libc, Binder IPC, Wakelocks, and mobile-specific kernel modifications.
+- [x] **1.3 Hardware & SoC Overview** — How ARM CPUs, RAM, modems, and UFS/eMMC flash storage fit together inside a smartphone.
 
 ### Module 2: Boot Process & Partition Layout
 - [ ] **2.1 The Android Boot Sequence** — Step-by-step from Boot ROM → Bootloader → Kernel → `init` → Zygote → System Server.
